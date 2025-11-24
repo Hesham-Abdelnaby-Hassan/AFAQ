@@ -4,6 +4,10 @@ import { styled } from 'styled-components';
 export const Wrapper = styled.section`
   padding: 1rem 0;
   border-bottom: 0.5px solid #3d3d3d;
+  width: 100%;
+  background-color: #1F2853;
+  display: flex;
+  justify-content: center;
 
   @media (max-width: 768px) {
     padding: 0.75rem 0;
@@ -11,11 +15,11 @@ export const Wrapper = styled.section`
 `;
 
 export const Inner = styled.div`
+  width: 100%;
+  padding: 2rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  width: 90%;
-  max-width: 1440px;
   margin: 0 auto;
 `;
 

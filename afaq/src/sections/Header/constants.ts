@@ -23,14 +23,26 @@ export const menu = {
 export const links = [
   {
     url: '/',
-    linkTo: 'Solutions',
+    linkTo: 'Home',
   },
   {
     url: '/',
-    linkTo: 'Learn',
+    linkTo: 'About Us',
   },
   {
     url: '/',
-    linkTo: 'About',
+    linkTo: 'Services',
+  },
+  {
+    url: '/',
+    linkTo: 'Projects',
+  },
+  {
+    url: '/',
+    linkTo: 'Partners',
+  },
+  {
+    url: '/',
+    linkTo: 'Contact Us',
   },
 ];

@@ -2,16 +2,16 @@
 import { styled } from 'styled-components';
 
 export const Wrapper = styled.section`
-  width: 100vw;
-  margin-top: 6.25rem;
+  width: 100%;
   background-color: #1F2853;
+  display: flex;
+  justify-content: center;
 `;
 
 export const Inner = styled.div`
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
+  max-width: 1200px;
+  width: 100%;
+  padding: 15rem 6rem;
 `;
 
 export const Pill = styled.div`
@@ -38,10 +38,12 @@ export const HeroTextContainer = styled.div`
   flex-direction: column;
   gap: 1.5rem;
   padding-bottom: 2rem;
-
+  
   h1 {
-    font-size: 6rem;
-    font-weight: 400;
+    font-size: 4rem;
+    font-weight: 300;
+    color: #F7F7F7;
+    font-family: 'AIRNT', sans-serif;
   }
 
   p {
@@ -50,6 +52,8 @@ export const HeroTextContainer = styled.div`
     font-size: 1.5rem;
     font-weight: 400;
     margin: 0 auto;
+    color: #F0E7D6;
+    font-family: 'INTER', sans-serif;
   }
 
   @media (max-width: 768px) {

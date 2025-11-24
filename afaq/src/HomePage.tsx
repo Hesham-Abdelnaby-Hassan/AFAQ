@@ -1,5 +1,6 @@
 import React from 'react';
 import HeroSection from './sections/HeroSection/HeroSection';
+import Header from './sections/Header';
 
 
 // Example icons (replace with SVGs from your design system)
@@ -22,6 +23,7 @@ const IconLeaf = ({ color = '#0487D9' }) => (
 export default function AfaqOnePage() {
     return (
         <>
+            <Header />
             <HeroSection />
         </>
     );
