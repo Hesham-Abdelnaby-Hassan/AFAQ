@@ -8,6 +8,20 @@
 }, */
 }
 
+@font-face {
+  font-family: 'AIRNT';
+  src: url('/fonts/AIRNT/Airnt.otf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'INTER';
+  src: url('/fonts/INTER/Inter-Regular.otf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
 /* :root {
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;

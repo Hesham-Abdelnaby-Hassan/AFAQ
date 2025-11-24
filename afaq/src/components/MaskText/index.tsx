@@ -4,7 +4,7 @@ import { useInView, motion } from 'framer-motion';
 import { useRef } from 'react';
 
 const MaskText = ({ phrases, tag }: { phrases: string[]; tag: string }) => {
-  const animate = {
+  const animate: any = {
     initial: {
       y: '100%',
     },
@@ -22,7 +22,7 @@ const MaskText = ({ phrases, tag }: { phrases: string[]; tag: string }) => {
           <LineMask key={index}>
             {tag === 'h1' ? (
               <motion.h1
-                // variants={animate}
+                variants={animate}
                 initial="initial"
                 animate={isInView ? 'open' : ''}
                 custom={index}
@@ -31,7 +31,7 @@ const MaskText = ({ phrases, tag }: { phrases: string[]; tag: string }) => {
               </motion.h1>
             ) : tag === 'h2' ? (
               <motion.h2
-                // variants={animate}
+                variants={animate}
                 initial="initial"
                 animate={isInView ? 'open' : ''}
                 custom={index}
@@ -40,7 +40,7 @@ const MaskText = ({ phrases, tag }: { phrases: string[]; tag: string }) => {
               </motion.h2>
             ) : tag === 'h3' ? (
               <motion.h3
-                // variants={animate}
+                variants={animate}
                 initial="initial"
                 animate={isInView ? 'open' : ''}
                 custom={index}
@@ -49,7 +49,7 @@ const MaskText = ({ phrases, tag }: { phrases: string[]; tag: string }) => {
               </motion.h3>
             ) : (
               <motion.p
-                // variants={animate}
+                variants={animate}
                 initial="initial"
                 animate={isInView ? 'open' : ''}
                 custom={index}

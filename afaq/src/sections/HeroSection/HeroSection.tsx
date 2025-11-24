@@ -7,7 +7,7 @@ import { mobileParagraphPhrases, mobilePhrases } from './constants';
 export default function HeroSection() {
     // const isMobile = useIsMobile();
     return (
-        <Wrapper style={{ backgroundColor: "#1F2853", width: '100%' }}>
+        <Wrapper>
             <Inner>
                 <HeroTextContainer>
                     <>

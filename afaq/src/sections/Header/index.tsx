@@ -8,10 +8,12 @@ import {
   CallToActions,
   BurgerMenu,
 } from './styles';
-import ic_bars from '../../../../public/svgs/ic_bars.svg';
+import logo from '../../assets/monitoring-svgrepo-com.svg';
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { links, menu } from './constants';
+import { links } from './constants';
+import AnimatedLink from '../../components/AnimatedLink';
+// import { links, menu } from './constants';
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -19,7 +21,7 @@ const Header = () => {
     <Wrapper>
       <Inner>
         <LogoContainer>
-          {/* <Image src={raft_logo} alt="raft_logo" priority /> */}
+          <img src={logo} alt="AFAQ Logo" width={40} height={40} color='#F7F7F7' style={{ color: "#F7F7F7" }} />
           <BurgerMenu onClick={() => setIsOpen(!isOpen)}>
             <motion.div
               // variants={menu}
@@ -30,9 +32,9 @@ const Header = () => {
           </BurgerMenu>
         </LogoContainer>
         <Nav className={isOpen ? 'active' : ''}>
-          {/* {links.map((link, i) => (
+          {links.map((link, i) => (
             <AnimatedLink key={i} title={link.linkTo} />
-          ))} */}
+          ))}
         </Nav>
         <CallToActions className={isOpen ? 'active' : ''}>
           {/* <AnimatedLink title="Login" />
