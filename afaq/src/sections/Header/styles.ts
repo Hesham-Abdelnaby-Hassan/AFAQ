@@ -3,7 +3,7 @@ import { styled } from 'styled-components';
 
 export const Wrapper = styled.section`
   padding: 1rem 0;
-  border-bottom: 0.5px solid #3d3d3d;
+  border-bottom: 0.5px solid #F7F7F7;
   width: 100%;
   background-color: #1F2853;
   display: flex;
