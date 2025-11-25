@@ -1,6 +1,8 @@
 import React from 'react';
 import HeroSection from './sections/HeroSection/HeroSection';
 import Header from './sections/Header';
+import Description from './sections/Description/Description';
+import MissionVision from './sections/MissionVision/MissionVision';
 
 
 // Example icons (replace with SVGs from your design system)
@@ -25,6 +27,8 @@ export default function AfaqOnePage() {
         <>
             <Header />
             <HeroSection />
+            <Description />
+            <MissionVision />
         </>
     );
 }

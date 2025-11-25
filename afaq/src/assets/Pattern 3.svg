@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1080 1350">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #c5efe7;
+      }
+
+      .cls-2 {
+        fill: none;
+      }
+
+      .cls-3 {
+        fill: url(#New_Pattern_9);
+      }
+    </style>
+    <pattern id="New_Pattern_9" data-name="New Pattern 9" x="0" y="0" width="257.41" height="213.01" patternTransform="translate(4952.64 7459.41)" patternUnits="userSpaceOnUse" viewBox="0 0 257.41 213.01">
+      <g>
+        <rect class="cls-2" width="257.41" height="213.01"/>
+        <g>
+          <rect class="cls-1" x="0" y="44.93" width="22.2" height="22.2" rx="3.45" ry="3.45"/>
+          <rect class="cls-1" x="38.41" y="83.34" width="33.48" height="33.48" rx="3.45" ry="3.45"/>
+          <rect class="cls-1" x="88.8" y="44.93" width="21.49" height="21.49" rx="3.45" ry="3.45"/>
+          <rect class="cls-1" x="129.67" y="85.8" width="30.66" height="30.66" rx="3.45" ry="3.45"/>
+          <rect class="cls-1" x="133.72" y="0" width="21.49" height="21.49" rx="3.45" ry="3.45"/>
+          <rect class="cls-1" x="174.6" y="40.87" width="30.66" height="30.66" rx="3.45" ry="3.45"/>
+          <path class="cls-1" d="M253.96,77.87h-38.91c-1.91,0-3.45,1.54-3.45,3.45v38.03c0,1.91-1.54,3.45-3.45,3.45h-38.03c-1.91,0-3.45,1.54-3.45,3.45v37.5c0,1.91-1.54,3.45-3.45,3.45h-36.79c-1.91,0-3.45-1.54-3.45-3.45v-38.2c0-1.91-1.54-3.45-3.45-3.45h-38.91c-1.91,0-3.45,1.54-3.45,3.45v38.91c0,1.91,1.54,3.45,3.45,3.45h38.2c1.91,0,3.45,1.54,3.45,3.45v38.2c0,1.91,1.54,3.45,3.45,3.45h38.91c1.91,0,3.45-1.54,3.45-3.45v-37.5c0-1.91,1.54-3.45,3.45-3.45h37.5c1.91,0,3.45-1.54,3.45-3.45v-38.03c0-1.91,1.54-3.45,3.45-3.45h38.03c1.91,0,3.45-1.54,3.45-3.45v-38.91c0-1.91-1.54-3.45-3.45-3.45Z"/>
+        </g>
+      </g>
+    </pattern>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <rect class="cls-3" y="0" width="1080" height="1350"/>
+  </g>
+</svg>

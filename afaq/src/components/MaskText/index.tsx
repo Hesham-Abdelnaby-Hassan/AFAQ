@@ -3,7 +3,7 @@ import { Body, LineMask } from './styles';
 import { useInView, motion } from 'framer-motion';
 import { useRef } from 'react';
 
-const MaskText = ({ phrases, tag }: { phrases: string[]; tag: string }) => {
+const MaskText = ({ phrases, tag, children }: { phrases: string[]; tag: string; children?: Element }) => {
   const animate: any = {
     initial: {
       y: '100%',

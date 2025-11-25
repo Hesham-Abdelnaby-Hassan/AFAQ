@@ -3,12 +3,31 @@ import { styled } from 'styled-components';
 
 export const Wrapper = styled.section`
   width: 100%;
-  background-color: #1F2853;
+  position: relative;
   display: flex;
   justify-content: center;
+
+  /* Background Image */
+  background-image: url('src/assets/5917.jpg_wh1200.jpg'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* Dark Layer (#1F2853) using pseudo-element */
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-color: #1F2853;
+    opacity: 0.85; /* Change intensity here */
+    pointer-events: none;
+  }
 `;
 
 export const Inner = styled.div`
+  position: relative;
+  z-index: 2;
+
   max-width: 1200px;
   width: 100%;
   padding: 15rem 6rem;
@@ -48,7 +67,6 @@ export const HeroTextContainer = styled.div`
 
   p {
     max-width: 41.75rem;
-    color: #bdbdbd;
     font-size: 1.5rem;
     font-weight: 400;
     margin: 0 auto;

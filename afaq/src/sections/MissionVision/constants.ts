@@ -1,0 +1,3 @@
+// For desktop
+export const vision = ["Redefine and lead the healthcare ecosystem by delivering innovative business solutions that advance digitalization, strengthen professional connections, and streamline the patient journey"];
+export const mission = ["AFAQ & Teriaq’s mission is to deliver innovative digital solutions that connect and empower healthcare providers, driving greater efficiency and quality across operations. By enhancing collaboration within the medical ecosystem, AFAQ ensures continuity of care and simplifies the patient journey — making access faster and more seamless. Through data-driven insights, the brand supports smarter decision-making and sustainable growth in the healthcare sector."];

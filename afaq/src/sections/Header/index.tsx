@@ -8,12 +8,11 @@ import {
   CallToActions,
   BurgerMenu,
 } from './styles';
-import logo from '../../assets/monitoring-svgrepo-com.svg';
+import logo from '../../assets/Icon sec 3.svg';
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { links } from './constants';
 import AnimatedLink from '../../components/AnimatedLink';
-// import { links, menu } from './constants';
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -21,7 +20,7 @@ const Header = () => {
     <Wrapper>
       <Inner>
         <LogoContainer>
-          {/* <img src={logo} alt="AFAQ Logo" width={40} height={40} color='#F7F7F7' style={{ color: "#F7F7F7" }} /> */}
+          <img src={logo} alt="AFAQ Logo" width={30} height={30} />
           <BurgerMenu onClick={() => setIsOpen(!isOpen)}>
             <motion.div
               // variants={menu}

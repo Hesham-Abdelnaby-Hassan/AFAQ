@@ -7,7 +7,7 @@ import { mobileParagraphPhrases, mobilePhrases } from './constants';
 export default function HeroSection() {
     // const isMobile = useIsMobile();
     return (
-        <Wrapper>
+        <Wrapper >
             <Inner>
                 <HeroTextContainer>
                     <>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 399.11 584.46">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #009696;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <rect class="cls-1" x="53.53" y="320.76" width="113.87" height="282.82" rx="56.94" ry="56.94" transform="translate(488.78 749.72) rotate(140.68)"/>
+      <g>
+        <rect class="cls-1" x="108.11" y="-30.95" width="113.87" height="282.82" rx="56.94" ry="56.94" transform="translate(184.16 308.14) rotate(-129.32)"/>
+        <rect class="cls-1" x="201.17" y="165.18" width="113.87" height="282.82" rx="56.94" ry="56.94" transform="translate(-72.52 533.08) rotate(-84.32)"/>
+      </g>
+    </g>
+  </g>
+</svg>
